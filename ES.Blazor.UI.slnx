@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ES.Blazor.UI.Client/ES.Blazor.UI.Client.csproj" />
+  <Project Path="ES.Blazor.UI.Server/ES.Blazor.UI.Server.csproj" />
+</Solution>
